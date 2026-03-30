@@ -1,0 +1,7 @@
+.vscode-server/
+venv/
+.cache/
+.ssh/
+id_rsa*
+.vscode-server/
+venv/

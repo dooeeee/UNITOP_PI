@@ -1,0 +1,12 @@
+{
+  "socketPath": "/tmp/mcp-DdezIx/mcp.sock",
+  "scheme": "unix",
+  "headers": {
+    "Authorization": "Nonce ba08b7e6-94b4-4443-946b-594078669cbd"
+  },
+  "pid": 1938,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1774590316048,
+  "workspaceFolders": [],
+  "isTrusted": true
+}
